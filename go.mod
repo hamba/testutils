@@ -1,6 +1,6 @@
 module github.com/hamba/testutils
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/ryanuber/go-glob v1.0.0
